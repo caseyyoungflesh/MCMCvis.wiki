@@ -38,3 +38,8 @@ MCMCnewfun(coda.object, params = 'B.matrix', func = mean)
 ### MCMCchains - arg to output in same dimensions as param in model with samples in Nth dim with an NxN array
 * `format = flat` or `multidimensional`
 * could simply grab the [1,1] format and make a cube or whatever, just as with the jags.pbject type function
+
+
+## 0.8.1 update
+* round function columns output to digits
+* Rhat always round to 2 digits
