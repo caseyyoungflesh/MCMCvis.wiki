@@ -10,5 +10,5 @@ See specific version page for package TODOs
 * `devtools::build_win()` #check on windows R devel
 * `devtools::revdep_check()` #reverse dependencies check
 * `devtools::release()` #RELEASE PACKAGE
-
+* [Make new badge](https://rozaxe.github.io/factory/) for page
 
