@@ -10,7 +10,7 @@ See specific version page for package TODOs
 * `devtools::check_rhub()` #check on rhub
 * `devtools::check_win_devel()` #check on windows R devel
 * `codemetar::write_codemeta()` #update json
-* `devtools::revdep_check()` #reverse dependencies check
+* `revdepcheck::revdep_check()` #reverse dependencies check
 * `devtools::release()` #RELEASE PACKAGE
 * [Make new badge](https://rozaxe.github.io/factory/) for page
 
