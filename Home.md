@@ -1,6 +1,3 @@
-# MCMCvis TODOs
-See specific version page for package TODOs
-
 ### STEPS TO UPDATE PACKAGE:
 
 * `devtools::document()` #updates documentation (help files)
