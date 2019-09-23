@@ -11,6 +11,7 @@
 * Update NEWS
 * Update DESCRIPTION
 * Update cran-comments
+* `devtools::spell_check() #check spelling
 * `devtools::release()` #RELEASE PACKAGE
 * [Make new badge](https://rozaxe.github.io/factory/) for page
 
