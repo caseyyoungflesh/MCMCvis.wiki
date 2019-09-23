@@ -6,7 +6,6 @@
 * Check package (button Rstudio)
 * Push to git (automatically checked on Ubuntu system with Travis)
 * `devtools::check_rhub()` #check on rhub
-* `devtools::check_win_devel()` #check on windows R devel
 * `codemetar::write_codemeta()` #update json
 * `revdepcheck::revdep_check()` #reverse dependencies check
 * Update NEWS
