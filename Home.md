@@ -4,8 +4,8 @@
 * Update Vignette
 * Install package and restart (button Rstudio)
 * Check package (button Rstudio)
-* Update NEWS
-* Update DESCRIPTION with new version number
+* Update `NEWS`
+* Update `DESCRIPTION` with new version number
 * Push to git (automatically checked on Ubuntu system with Travis)
 * `devtools::check_rhub()` #check on rhub
 * `devtools::check_win_devel()` #check on win devel
