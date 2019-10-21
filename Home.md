@@ -1,5 +1,6 @@
 ### STEPS TO UPDATE PACKAGE:
 
+* Create `dev` branch to start making changes
 * `devtools::document()` #updates documentation (help files)
 * Update Vignette
 * Install package and restart (button Rstudio)
