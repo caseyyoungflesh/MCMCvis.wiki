@@ -11,7 +11,7 @@
 * Pull request for `dev` branch in to master once deemed stable to be on Github
 * [Make new badge](https://rozaxe.github.io/factory/) for page
 
-### ADDITIONAL STEPS FOR GITHUB UPDATE:
+### ADDITIONAL STEPS FOR CRAN UPDATE:
 * `devtools::check_rhub()` #check on rhub (should receive three emails)
 * `devtools::check_win_devel()` #check on win devel (should receive one email)
 * `codemetar::write_codemeta()` #update json
