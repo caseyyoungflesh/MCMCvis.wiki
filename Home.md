@@ -7,8 +7,9 @@
 * Check package (button Rstudio)
 * Update `NEWS`
 * Update `DESCRIPTION` with new version number
-* Push to git (automatically checked on Ubuntu system with Travis)
+* Push to git (automatically checked on Ubuntu system with Travis) - update to use Github
 * Pull request for `dev` branch in to master once deemed stable to be on Github
+* Create new 'release' on Github
 * [Make new badge](https://rozaxe.github.io/factory/) for page
 
 ### ADDITIONAL STEPS FOR CRAN UPDATE:
