@@ -1,7 +1,8 @@
 ### STEPS TO UPDATE PACKAGE:
 
 * Create `dev` branch to start making changes
-* `devtools::document()` #updates documentation (help files)
+* Check to make sure `Generate documentation with Roxygen` box is ticked in RStudio (Tools >> Project Options >> Build Tools)
+* Check to make sure documentation is produced with each package build (Tools >> Project Options >> Build Tools >> configure)
 * Update Vignette
 * Install package and restart (button Rstudio)
 * Check package (button Rstudio)
