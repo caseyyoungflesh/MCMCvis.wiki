@@ -18,7 +18,7 @@
 * `devtools::check_rhub()` #check on rhub (should receive three emails)
 * `devtools::check_win_devel()` #check on win devel (should receive one email)
 * `codemetar::write_codemeta()` #update json
-* revdepcheck::revdep_check(num_workers = 4) #Check reverse dependencies
+* `revdepcheck::revdep_check(num_workers = 4)` #Check reverse dependencies
 * Update `cran-comments`
 * `devtools::spell_check()` #check spelling
 * `devtools::release()` #RELEASE PACKAGE
