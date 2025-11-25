@@ -15,8 +15,9 @@
 * [Make new badge](https://rozaxe.github.io/factory/) for page
 
 ### ADDITIONAL STEPS FOR CRAN UPDATE:
-* `devtools::check_rhub()` #check on rhub (should receive three emails)
+* `devtools::check_win_release()` #check on win release (should receive one email)
 * `devtools::check_win_devel()` #check on win devel (should receive one email)
+* `devtools::check_mac_release()` #check on mac release (need to check link given)
 * `codemetar::write_codemeta()` #update json
 * `revdepcheck::revdep_check(num_workers = 4)` #Check reverse dependencies
 * Update `cran-comments`
