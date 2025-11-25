@@ -18,6 +18,7 @@
 * `devtools::check_win_release()` #check on win release (should receive one email)
 * `devtools::check_win_devel()` #check on win devel (should receive one email)
 * `devtools::check_mac_release()` #check on mac release (need to check link given)
+* `rhub::rhub_check()` #check on rhub (follow instructions if not yet setup)
 * `codemetar::write_codemeta()` #update json
 * `revdepcheck::revdep_check(num_workers = 4)` #Check reverse dependencies
 * Update `cran-comments`
